@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/* CoreRock design system — Fleet-structured tokens + brand palette */
+:root {
+  --bg-primary: #0b0b0c;
+  --bg-secondary: #121214;
+  --surface-primary: #17181b;
+  --surface-secondary: #1e2024;
+  --text-primary: #f8f7f3;
+  --text-secondary: #d7d3cb;
+  --text-muted: #a7a198;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --gold-deep: #945700;
+  --gold-main: #c8871d;
+  --gold-light: #ffc13f;
+  --gold-gradient: linear-gradient(90deg, #945700 0%, #ffc13f 100%);
+  --core-green: #102422;
+  --radius-btn: 14px;
+  --radius-card: 20px;
+  --radius-input: 14px;
+  --radius-panel: 24px;
+  --container: min(1200px, calc(100% - 48px));
+  --section-y: clamp(5rem, 8vw, 10rem);
+}
+
+@theme inline {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-secondary: var(--bg-secondary);
+  --color-surface-primary: var(--surface-primary);
+  --color-surface-secondary: var(--surface-secondary);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-border-subtle: var(--border-subtle);
+  --color-border-strong: var(--border-strong);
+  --color-gold-deep: var(--gold-deep);
+  --color-gold-main: var(--gold-main);
+  --color-gold-light: var(--gold-light);
+  --color-core-green: var(--core-green);
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-sora);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-inter), system-ui, sans-serif;
+}
+
+::selection {
+  background: rgba(200, 135, 29, 0.35);
+  color: var(--text-primary);
+}
+
+/* Subtle grain — fica atrás do conteúdo (antes z-50 cobria main abaixo da navbar) */
+.grain {
+  isolation: isolate;
+}
+
+.grain::before {
+  content: "";
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  z-index: 0;
+}
