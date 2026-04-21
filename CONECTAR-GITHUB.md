@@ -1,6 +1,6 @@
-# Conectar este projeto ao GitHub (`site-corerock`)
+# Conectar este projeto ao GitHub (`corerock`)
 
-O `package.json` já usa o nome **`site-corerock`**. Use o **mesmo nome** no repositório GitHub (ou outro — o que importa é o `remote`).
+O `package.json` já usa o nome **`corerock`**. Use o **mesmo nome** no repositório GitHub (ou outro — o que importa é o `remote`).
 
 ## 1. Terminal — na pasta do projeto
 
@@ -8,7 +8,7 @@ O `package.json` já usa o nome **`site-corerock`**. Use o **mesmo nome** no rep
 cd ~/Documents/Cursor/minevision
 git init -b main
 git add .
-git commit -m "Initial commit: site CoreRock"
+git commit -m "Initial commit: CoreRock"
 ```
 
 Se o Git pedir identidade:
@@ -21,7 +21,7 @@ git config --global user.email "seu-email@exemplo.com"
 ## 2. Criar o repositório no GitHub
 
 1. Abra **https://github.com/new**
-2. **Repository name:** `site-corerock` (recomendado, alinhado ao projeto)
+2. **Repository name:** `corerock` (recomendado, alinhado ao projeto)
 3. Escolha **Public** ou **Private**
 4. **Não** marque “Add a README” (o projeto já tem ficheiros)
 5. Clique em **Create repository**
@@ -32,7 +32,7 @@ Substitua `SEU-USUARIO` pelo seu utilizador GitHub:
 
 ```bash
 cd ~/Documents/Cursor/minevision
-git remote add origin https://github.com/SEU-USUARIO/site-corerock.git
+git remote add origin https://github.com/SEU-USUARIO/corerock.git
 git branch -M main
 git push -u origin main
 ```
@@ -45,7 +45,7 @@ git push -u origin main
 Se usar chave SSH:
 
 ```bash
-git remote add origin git@github.com:SEU-USUARIO/site-corerock.git
+git remote add origin git@github.com:SEU-USUARIO/corerock.git
 git push -u origin main
 ```
 
